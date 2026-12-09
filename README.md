@@ -84,8 +84,7 @@ without replaying the phases before it.
 
 I design the game: its systems, economy and progression, including the balancing targets for each phase. I also
 direct, review and playtest every change. The code is written together with
-[Claude Code](https://claude.com/claude-code) (Anthropic's AI coding assistant) as a pair programmer. Working this
-way lets one person build a game of this size, with the architecture and test coverage above.
+[Claude Code](https://claude.com/claude-code) as a pair programmer.
 
 ## Tech
 
